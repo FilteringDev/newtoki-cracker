@@ -1,0 +1,30 @@
+{
+  "name": "@filteringdev/newtoki-cracker",
+  "version": "0.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "build:userscript": "npm run build -w builder -- --minify true --use-cache false --build-type production --SubscriptionUrl https://cdn.jsdelivr.net/npm/@filteringdev/newtoki-cracker@latest/dist/newtoki-cracker.user.js",
+    "build": "npm run build:userscript",
+    "debug": "npm run debug -w builder",
+    "lint": "npm run lint -w builder && npm run lint -w userscript"
+  },
+  "files": [
+    "dist/**/*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FilteringDev/newtoki-cracker.git"
+  },
+  "license": "MPL-2.0",
+  "workspaces": [
+    "userscript",
+    "builder"
+  ],
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.59.4",
+    "@typescript-eslint/parser": "^8.59.4",
+    "eslint": "^10.4.0",
+    "typescript-eslint": "^8.59.4"
+  }
+}
